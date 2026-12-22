@@ -1,6 +1,8 @@
-Converter Número
+Formatação Numérica
 ```
-Formatação numérica. Use sempre CultureInfo.InvariantCulture (.ToString("F2", CultureInfo.InvariantCulture)) para garantir o separador decimal com ponto (100.00) e nunca vírgula (100,00), mesmo em servidores Windows em português
+Use sempre CultureInfo.InvariantCulture (.ToString("F2", CultureInfo.InvariantCulture)) 
+para garantir o separador decimal com ponto (100.00) e nunca vírgula (100,00), 
+mesmo em servidores Windows em português
 ```
 
 Simulador Novo Cnpj
