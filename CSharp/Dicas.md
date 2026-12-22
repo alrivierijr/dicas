@@ -1,14 +1,14 @@
-### Converter Número
+Converter Número
 ```
 Formatação numérica. Use sempre CultureInfo.InvariantCulture (.ToString("F2", CultureInfo.InvariantCulture)) para garantir o separador decimal com ponto (100.00) e nunca vírgula (100,00), mesmo em servidores Windows em português
 ```
 
-### Simulador Novo Cnpj
+Simulador Novo Cnpj
 ```
 https://servicos.receitafederal.gov.br/servico/cnpj-alfa/simular
 ```
 
-### JS para Validar Novo Cnpj
+JS para Validar Novo Cnpj
 ```
 function cnpjValido(cnpj) {
     if (!cnpj) return false;
@@ -62,7 +62,7 @@ function cnpjValido(cnpj) {
 
 ```
 
-### Máscara Novo Cnpj
+Máscara Novo Cnpj
 ```
     $('html').on('focus', '.mask-cnpj', function () {
         if ($(this).data("mask") === undefined)
